@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Software Engineering Student · 1337 / UM6P</strong><br>
-  Backend Engineering · Full-Stack Development · DevOps
+  AI Engineering · Full-Stack Development · DevOps
 </p>
 
 <p align="center">
@@ -17,15 +17,13 @@
 
 I'm a software engineering student based in Morocco. I've completed the Common Core at 1337 (42 Network), building a foundation in C, C++, Linux, and collaborative software development. I enjoy building reliable applications and learning how software works from the system level to the web.
 
-**Open to a six-month software engineering internship**, particularly in backend, full-stack, or DevOps.
-
 ## Featured projects
 
 | Project | What it does | Technologies |
 | :--- | :--- | :--- |
 | [**Younity**](https://github.com/Liams-theCreator/Younity) | Campus event management platform built as a team. I contributed registration flows, organizer features, admin review interfaces, and API integration. | React, TypeScript, REST APIs |
 | [**Minishell**](https://github.com/hmouis/minishell) | A collaborative Unix shell supporting command execution, pipes, redirections, and built-in commands. | C, Linux |
-| [**Libft**](https://github.com/oait-h-m/libft) | My implementation of a C utility library, built to strengthen memory management and low-level programming fundamentals. | C |
+| [**Inception**](https://github.com/oait-h-m/Inception) | Multi-service infrastructure deployed with Docker Compose, custom containers, TLS reverse proxy, and persistent database storage. | Docker, NGINX, WordPress, MariaDB |
 
 ## Technologies
 
