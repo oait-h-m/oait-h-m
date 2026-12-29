@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Oussama Ait H'mad 👋</h1>
+<h1 align="center">Hi, I'm Oussama Ait H'mad </h1>
 
 <p align="center">
   <strong>Software Engineering Student · 1337 / UM6P</strong><br>
